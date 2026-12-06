@@ -14,7 +14,7 @@
     "timeDay": 1149,
     "timeWeek": 1135,
     "timeMonth": 1119,
-    "timeYear": 1542,
+    "timeYear": 1538,
     "dailyMinutesDown": {
       "2026-06-15": 761,
       "2026-06-16": 345,
@@ -71,16 +71,16 @@
     "url": "https://obchod.auto-mat.cz/",
     "icon": "https://icons.duckduckgo.com/ip3/obchod.auto-mat.cz.ico",
     "slug": "automat-eshop-obchod-auto-mat-cz",
-    "status": "down",
-    "uptime": "99.55%",
-    "uptimeDay": "56.23%",
-    "uptimeWeek": "65.98%",
-    "uptimeMonth": "80.12%",
-    "uptimeYear": "97.68%",
+    "status": "up",
+    "uptime": "99.53%",
+    "uptimeDay": "36.83%",
+    "uptimeWeek": "63.21%",
+    "uptimeMonth": "79.49%",
+    "uptimeYear": "97.63%",
     "time": 1435,
-    "timeDay": 895,
-    "timeWeek": 1082,
-    "timeMonth": 1208,
+    "timeDay": 995,
+    "timeWeek": 1098,
+    "timeMonth": 1210,
     "timeYear": 1412,
     "dailyMinutesDown": {
       "2025-12-07": 74,
@@ -160,7 +160,7 @@
       "2026-12-02": 1075,
       "2026-12-04": 235,
       "2026-12-05": 470,
-      "2026-12-06": 160
+      "2026-12-06": 439
     }
   },
   {
@@ -178,7 +178,7 @@
     "timeDay": 1660,
     "timeWeek": 1473,
     "timeMonth": 1408,
-    "timeYear": 1713,
+    "timeYear": 1711,
     "dailyMinutesDown": {
       "2026-06-14": 475,
       "2026-06-15": 759,
@@ -327,7 +327,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/test.dopracenakole.cz.ico",
     "slug": "do-prace-na-kole-reg-test-test-dopracenakole-cz",
     "status": "down",
-    "uptime": "62.52%",
+    "uptime": "62.51%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -338,7 +338,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 375,
+      "2026-12-06": 656,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -998,7 +998,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 376,
+      "2026-12-06": 656,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -1382,7 +1382,7 @@
     "timeMonth": 500,
     "timeYear": 478,
     "dailyMinutesDown": {
-      "2026-12-06": 376,
+      "2026-12-06": 657,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
