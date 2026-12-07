@@ -71,17 +71,17 @@
     "url": "https://obchod.auto-mat.cz/",
     "icon": "https://icons.duckduckgo.com/ip3/obchod.auto-mat.cz.ico",
     "slug": "automat-eshop-obchod-auto-mat-cz",
-    "status": "down",
-    "uptime": "99.53%",
-    "uptimeDay": "70.70%",
-    "uptimeWeek": "61.51%",
-    "uptimeMonth": "79.76%",
-    "uptimeYear": "97.61%",
+    "status": "up",
+    "uptime": "99.52%",
+    "uptimeDay": "70.92%",
+    "uptimeWeek": "59.71%",
+    "uptimeMonth": "79.35%",
+    "uptimeYear": "97.57%",
     "time": 1433,
-    "timeDay": 807,
-    "timeWeek": 998,
-    "timeMonth": 1195,
-    "timeYear": 1411,
+    "timeDay": 992,
+    "timeWeek": 1025,
+    "timeMonth": 1198,
+    "timeYear": 1410,
     "dailyMinutesDown": {
       "2025-12-08": 27,
       "2025-12-12": 57,
@@ -160,7 +160,7 @@
       "2026-12-04": 235,
       "2026-12-05": 470,
       "2026-12-06": 439,
-      "2026-12-07": 171
+      "2026-12-07": 353
     }
   },
   {
@@ -338,7 +338,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 404,
+      "2026-12-07": 589,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -998,7 +998,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 405,
+      "2026-12-07": 590,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -1382,7 +1382,7 @@
     "timeMonth": 496,
     "timeYear": 477,
     "dailyMinutesDown": {
-      "2026-12-07": 405,
+      "2026-12-07": 590,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
