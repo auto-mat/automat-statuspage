@@ -72,16 +72,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/obchod.auto-mat.cz.ico",
     "slug": "automat-eshop-obchod-auto-mat-cz",
     "status": "down",
-    "uptime": "99.54%",
+    "uptime": "99.53%",
     "uptimeDay": "70.70%",
-    "uptimeWeek": "63.20%",
-    "uptimeMonth": "80.15%",
-    "uptimeYear": "97.64%",
+    "uptimeWeek": "61.51%",
+    "uptimeMonth": "79.76%",
+    "uptimeYear": "97.61%",
     "time": 1433,
     "timeDay": 807,
     "timeWeek": 998,
     "timeMonth": 1195,
-    "timeYear": 1410,
+    "timeYear": 1411,
     "dailyMinutesDown": {
       "2025-12-08": 27,
       "2025-12-12": 57,
@@ -160,7 +160,7 @@
       "2026-12-04": 235,
       "2026-12-05": 470,
       "2026-12-06": 439,
-      "2026-12-07": 1
+      "2026-12-07": 171
     }
   },
   {
@@ -327,7 +327,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/test.dopracenakole.cz.ico",
     "slug": "do-prace-na-kole-reg-test-test-dopracenakole-cz",
     "status": "down",
-    "uptime": "62.49%",
+    "uptime": "62.48%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -338,7 +338,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 234,
+      "2026-12-07": 404,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -813,7 +813,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/tiles.prahounakole.cz.ico",
     "slug": "dlazdice-pro-mapu",
     "status": "up",
-    "uptime": "89.55%",
+    "uptime": "89.56%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -998,7 +998,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 235,
+      "2026-12-07": 405,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -1382,7 +1382,7 @@
     "timeMonth": 496,
     "timeYear": 477,
     "dailyMinutesDown": {
-      "2026-12-07": 235,
+      "2026-12-07": 405,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
