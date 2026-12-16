@@ -12,9 +12,9 @@
     "uptimeYear": "97.06%",
     "time": 1578,
     "timeDay": 1224,
-    "timeWeek": 1187,
-    "timeMonth": 1124,
-    "timeYear": 1487,
+    "timeWeek": 1192,
+    "timeMonth": 1103,
+    "timeYear": 1488,
     "dailyMinutesDown": {
       "2026-06-15": 761,
       "2026-06-16": 345,
@@ -71,17 +71,17 @@
     "url": "https://obchod.auto-mat.cz/",
     "icon": "https://icons.duckduckgo.com/ip3/obchod.auto-mat.cz.ico",
     "slug": "automat-eshop-obchod-auto-mat-cz",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "71.69%",
-    "uptimeMonth": "74.26%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "72.99%",
+    "uptimeMonth": "74.25%",
     "uptimeYear": "97.09%",
-    "time": 1405,
-    "timeDay": 1431,
-    "timeWeek": 1174,
-    "timeMonth": 1150,
-    "timeYear": 1400,
+    "time": 1404,
+    "timeDay": 1042,
+    "timeWeek": 1155,
+    "timeMonth": 1128,
+    "timeYear": 1391,
     "dailyMinutesDown": {
       "2025-12-17": 20,
       "2025-12-19": 30,
@@ -161,7 +161,8 @@
       "2026-12-10": 655,
       "2026-12-11": 630,
       "2026-12-14": 277,
-      "2026-12-13": 850
+      "2026-12-13": 850,
+      "2026-12-16": 2
     }
   },
   {
@@ -177,8 +178,8 @@
     "uptimeYear": "96.94%",
     "time": 1714,
     "timeDay": 1803,
-    "timeWeek": 1458,
-    "timeMonth": 1403,
+    "timeWeek": 1470,
+    "timeMonth": 1379,
     "timeYear": 1676,
     "dailyMinutesDown": {
       "2026-06-14": 475,
@@ -245,7 +246,7 @@
     "uptimeYear": "97.26%",
     "time": 703,
     "timeDay": 1261,
-    "timeWeek": 908,
+    "timeWeek": 913,
     "timeMonth": 894,
     "timeYear": 700,
     "dailyMinutesDown": {
@@ -312,9 +313,9 @@
     "uptimeYear": "99.98%",
     "time": 687,
     "timeDay": 729,
-    "timeWeek": 666,
-    "timeMonth": 657,
-    "timeYear": 674,
+    "timeWeek": 660,
+    "timeMonth": 659,
+    "timeYear": 673,
     "dailyMinutesDown": {
       "2026-01-06": 33,
       "2026-02-13": 49,
@@ -327,7 +328,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/test.dopracenakole.cz.ico",
     "slug": "do-prace-na-kole-reg-test-test-dopracenakole-cz",
     "status": "down",
-    "uptime": "62.20%",
+    "uptime": "62.18%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -338,7 +339,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1123,
+      "2026-12-16": 451,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -701,8 +703,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -718,8 +719,8 @@
     "uptimeYear": "99.86%",
     "time": 1179,
     "timeDay": 1149,
-    "timeWeek": 1038,
-    "timeMonth": 1072,
+    "timeWeek": 1050,
+    "timeMonth": 1070,
     "timeYear": 1205,
     "dailyMinutesDown": {
       "2026-02-09": 58,
@@ -742,9 +743,9 @@
     "uptimeYear": "98.65%",
     "time": 2400,
     "timeDay": 1648,
-    "timeWeek": 1536,
-    "timeMonth": 2649,
-    "timeYear": 2666,
+    "timeWeek": 1565,
+    "timeMonth": 2690,
+    "timeYear": 2670,
     "dailyMinutesDown": {
       "2025-12-18": 68,
       "2025-12-26": 21,
@@ -793,9 +794,9 @@
     "uptimeYear": "99.71%",
     "time": 791,
     "timeDay": 1247,
-    "timeWeek": 1006,
-    "timeMonth": 1000,
-    "timeYear": 830,
+    "timeWeek": 1026,
+    "timeMonth": 993,
+    "timeYear": 831,
     "dailyMinutesDown": {
       "2026-01-05": 20,
       "2026-02-06": 41,
@@ -813,15 +814,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/tiles.prahounakole.cz.ico",
     "slug": "dlazdice-pro-mapu",
     "status": "up",
-    "uptime": "89.60%",
+    "uptime": "89.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.53%",
     "time": 700,
     "timeDay": 941,
-    "timeWeek": 902,
-    "timeMonth": 966,
+    "timeWeek": 907,
+    "timeMonth": 974,
     "timeYear": 727,
     "dailyMinutesDown": {
       "2025-12-28": 787,
@@ -855,8 +856,8 @@
     "uptimeYear": "95.53%",
     "time": 704,
     "timeDay": 1598,
-    "timeWeek": 1002,
-    "timeMonth": 930,
+    "timeWeek": 1023,
+    "timeMonth": 933,
     "timeYear": 705,
     "dailyMinutesDown": {
       "2026-06-12": 96,
@@ -929,8 +930,8 @@
     "uptimeYear": "99.79%",
     "time": 1063,
     "timeDay": 2087,
-    "timeWeek": 1636,
-    "timeMonth": 1648,
+    "timeWeek": 1661,
+    "timeMonth": 1637,
     "timeYear": 1143,
     "dailyMinutesDown": {
       "2026-02-13": 46,
@@ -945,16 +946,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/automat.klub-pratel.cz.ico",
     "slug": "klub-pratel-automat-automat-klub-pratel-cz",
     "status": "up",
-    "uptime": "99.70%",
+    "uptime": "99.71%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.78%",
     "time": 958,
     "timeDay": 2006,
-    "timeWeek": 1521,
-    "timeMonth": 1417,
-    "timeYear": 1025,
+    "timeWeek": 1537,
+    "timeMonth": 1423,
+    "timeYear": 1026,
     "dailyMinutesDown": {
       "2026-02-06": 41,
       "2026-02-13": 46,
@@ -987,7 +988,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/investigace.klub-pratel.cz.ico",
     "slug": "klub-pratel-investigace-investigace-klub-pratel-cz",
     "status": "down",
-    "uptime": "42.08%",
+    "uptime": "42.07%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -998,7 +999,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1124,
+      "2026-12-16": 451,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1361,8 +1363,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -1378,11 +1379,12 @@
     "uptimeYear": "0.00%",
     "time": 503,
     "timeDay": 1090,
-    "timeWeek": 554,
-    "timeMonth": 514,
+    "timeWeek": 578,
+    "timeMonth": 500,
     "timeYear": 477,
     "dailyMinutesDown": {
-      "2026-12-15": 1124,
+      "2026-12-16": 451,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1745,8 +1747,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -1755,16 +1756,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/limesurvey.dopracenakole.net.ico",
     "slug": "limesurvey-limesurvey-dopracenakole-net",
     "status": "down",
-    "uptime": "99.06%",
-    "uptimeDay": "87.47%",
-    "uptimeWeek": "98.21%",
-    "uptimeMonth": "99.59%",
-    "uptimeYear": "96.51%",
+    "uptime": "99.03%",
+    "uptimeDay": "34.16%",
+    "uptimeWeek": "90.59%",
+    "uptimeMonth": "97.84%",
+    "uptimeYear": "96.37%",
     "time": 980,
     "timeDay": 0,
-    "timeWeek": 1264,
-    "timeMonth": 1303,
-    "timeYear": 997,
+    "timeWeek": 1296,
+    "timeMonth": 1300,
+    "timeYear": 996,
     "dailyMinutesDown": {
       "2026-02-06": 41,
       "2026-07-26": 82,
@@ -1781,7 +1782,8 @@
       "2026-10-26": 1440,
       "2026-10-25": 1440,
       "2026-10-24": 1176,
-      "2026-12-15": 180
+      "2026-12-16": 452,
+      "2026-12-15": 497
     }
   }
 ]
