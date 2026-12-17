@@ -14,7 +14,7 @@
     "timeDay": 1206,
     "timeWeek": 1194,
     "timeMonth": 1107,
-    "timeYear": 1488,
+    "timeYear": 1487,
     "dailyMinutesDown": {
       "2026-06-15": 761,
       "2026-06-16": 345,
@@ -71,19 +71,18 @@
     "url": "https://obchod.auto-mat.cz/",
     "icon": "https://icons.duckduckgo.com/ip3/obchod.auto-mat.cz.ico",
     "slug": "automat-eshop-obchod-auto-mat-cz",
-    "status": "up",
+    "status": "down",
     "uptime": "99.40%",
-    "uptimeDay": "55.05%",
-    "uptimeWeek": "66.59%",
-    "uptimeMonth": "73.77%",
+    "uptimeDay": "54.95%",
+    "uptimeWeek": "69.84%",
+    "uptimeMonth": "74.13%",
     "uptimeYear": "96.97%",
-    "time": 1402,
-    "timeDay": 897,
-    "timeWeek": 1132,
-    "timeMonth": 1136,
-    "timeYear": 1389,
+    "time": 1400,
+    "timeDay": 820,
+    "timeWeek": 1141,
+    "timeMonth": 1120,
+    "timeYear": 1387,
     "dailyMinutesDown": {
-      "2025-12-17": 20,
       "2025-12-19": 30,
       "2025-12-21": 146,
       "2025-12-25": 17,
@@ -162,7 +161,8 @@
       "2026-12-11": 630,
       "2026-12-14": 277,
       "2026-12-13": 850,
-      "2026-12-16": 647
+      "2026-12-16": 647,
+      "2026-12-17": 1
     }
   },
   {
@@ -328,7 +328,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/test.dopracenakole.cz.ico",
     "slug": "do-prace-na-kole-reg-test-test-dopracenakole-cz",
     "status": "down",
-    "uptime": "62.17%",
+    "uptime": "62.16%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -339,7 +339,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 1098,
+      "2026-12-17": 21,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -702,8 +703,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -745,7 +745,7 @@
     "timeDay": 1639,
     "timeWeek": 1575,
     "timeMonth": 2655,
-    "timeYear": 2667,
+    "timeYear": 2670,
     "dailyMinutesDown": {
       "2025-12-18": 68,
       "2025-12-26": 21,
@@ -955,7 +955,7 @@
     "timeDay": 1646,
     "timeWeek": 1553,
     "timeMonth": 1431,
-    "timeYear": 1027,
+    "timeYear": 1028,
     "dailyMinutesDown": {
       "2026-02-06": 41,
       "2026-02-13": 46,
@@ -988,7 +988,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/investigace.klub-pratel.cz.ico",
     "slug": "klub-pratel-investigace-investigace-klub-pratel-cz",
     "status": "down",
-    "uptime": "42.06%",
+    "uptime": "42.05%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -999,7 +999,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 1099,
+      "2026-12-17": 22,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1362,8 +1363,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -1381,9 +1381,10 @@
     "timeDay": 548,
     "timeWeek": 573,
     "timeMonth": 502,
-    "timeYear": 477,
+    "timeYear": 476,
     "dailyMinutesDown": {
-      "2026-12-16": 1099,
+      "2026-12-17": 22,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1746,8 +1747,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -1756,16 +1756,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/limesurvey.dopracenakole.net.ico",
     "slug": "limesurvey-limesurvey-dopracenakole-net",
     "status": "down",
-    "uptime": "99.01%",
+    "uptime": "99.00%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "84.17%",
-    "uptimeMonth": "96.36%",
-    "uptimeYear": "96.24%",
+    "uptimeWeek": "80.57%",
+    "uptimeMonth": "95.53%",
+    "uptimeYear": "96.17%",
     "time": 980,
     "timeDay": 0,
     "timeWeek": 1296,
     "timeMonth": 1300,
-    "timeYear": 996,
+    "timeYear": 997,
     "dailyMinutesDown": {
       "2026-02-06": 41,
       "2026-07-26": 82,
@@ -1782,7 +1782,8 @@
       "2026-10-26": 1440,
       "2026-10-25": 1440,
       "2026-10-24": 1176,
-      "2026-12-16": 1099,
+      "2026-12-17": 22,
+      "2026-12-16": 1440,
       "2026-12-15": 497
     }
   }
