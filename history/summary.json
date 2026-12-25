@@ -13,8 +13,8 @@
     "time": 1574,
     "timeDay": 1258,
     "timeWeek": 1132,
-    "timeMonth": 1124,
-    "timeYear": 1481,
+    "timeMonth": 1133,
+    "timeYear": 1482,
     "dailyMinutesDown": {
       "2026-06-15": 761,
       "2026-06-16": 345,
@@ -71,19 +71,18 @@
     "url": "https://obchod.auto-mat.cz/",
     "icon": "https://icons.duckduckgo.com/ip3/obchod.auto-mat.cz.ico",
     "slug": "automat-eshop-obchod-auto-mat-cz",
-    "status": "up",
+    "status": "down",
     "uptime": "99.30%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "72.79%",
-    "uptimeMonth": "70.82%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "73.36%",
+    "uptimeMonth": "72.20%",
     "uptimeYear": "96.43%",
-    "time": 1392,
-    "timeDay": 1629,
-    "timeWeek": 1176,
-    "timeMonth": 1113,
-    "timeYear": 1380,
+    "time": 1391,
+    "timeDay": 1058,
+    "timeWeek": 1109,
+    "timeMonth": 1096,
+    "timeYear": 1378,
     "dailyMinutesDown": {
-      "2025-12-25": 17,
       "2025-12-26": 19,
       "2025-12-27": 29,
       "2025-12-28": 73,
@@ -165,7 +164,8 @@
       "2026-12-18": 612,
       "2026-12-20": 366,
       "2026-12-21": 470,
-      "2026-12-22": 1131
+      "2026-12-22": 1131,
+      "2026-12-25": 2
     }
   },
   {
@@ -182,8 +182,8 @@
     "time": 1712,
     "timeDay": 1657,
     "timeWeek": 1429,
-    "timeMonth": 1378,
-    "timeYear": 1672,
+    "timeMonth": 1385,
+    "timeYear": 1674,
     "dailyMinutesDown": {
       "2026-06-14": 475,
       "2026-06-15": 759,
@@ -250,7 +250,7 @@
     "time": 701,
     "timeDay": 1088,
     "timeWeek": 928,
-    "timeMonth": 923,
+    "timeMonth": 932,
     "timeYear": 702,
     "dailyMinutesDown": {
       "2026-06-12": 208,
@@ -317,7 +317,7 @@
     "time": 686,
     "timeDay": 652,
     "timeWeek": 626,
-    "timeMonth": 670,
+    "timeMonth": 669,
     "timeYear": 673,
     "dailyMinutesDown": {
       "2026-01-06": 33,
@@ -331,7 +331,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/test.dopracenakole.cz.ico",
     "slug": "do-prace-na-kole-reg-test-test-dopracenakole-cz",
     "status": "down",
-    "uptime": "61.92%",
+    "uptime": "61.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -342,7 +342,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 312,
+      "2026-12-25": 59,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -705,8 +706,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -723,8 +723,8 @@
     "time": 1187,
     "timeDay": 1265,
     "timeWeek": 1100,
-    "timeMonth": 1094,
-    "timeYear": 1201,
+    "timeMonth": 1103,
+    "timeYear": 1200,
     "dailyMinutesDown": {
       "2026-02-09": 58,
       "2026-02-14": 18,
@@ -747,8 +747,8 @@
     "time": 2388,
     "timeDay": 1416,
     "timeWeek": 1277,
-    "timeMonth": 2518,
-    "timeYear": 2677,
+    "timeMonth": 2563,
+    "timeYear": 2681,
     "dailyMinutesDown": {
       "2025-12-26": 21,
       "2025-12-27": 21,
@@ -799,7 +799,7 @@
     "time": 798,
     "timeDay": 977,
     "timeWeek": 1046,
-    "timeMonth": 1004,
+    "timeMonth": 1008,
     "timeYear": 839,
     "dailyMinutesDown": {
       "2026-01-05": 20,
@@ -826,7 +826,7 @@
     "time": 703,
     "timeDay": 816,
     "timeWeek": 802,
-    "timeMonth": 881,
+    "timeMonth": 875,
     "timeYear": 731,
     "dailyMinutesDown": {
       "2025-12-28": 787,
@@ -863,8 +863,8 @@
     "time": 704,
     "timeDay": 1022,
     "timeWeek": 880,
-    "timeMonth": 929,
-    "timeYear": 708,
+    "timeMonth": 938,
+    "timeYear": 707,
     "dailyMinutesDown": {
       "2026-06-12": 96,
       "2026-06-13": 68,
@@ -937,7 +937,7 @@
     "time": 1078,
     "timeDay": 1551,
     "timeWeek": 1887,
-    "timeMonth": 1678,
+    "timeMonth": 1695,
     "timeYear": 1166,
     "dailyMinutesDown": {
       "2026-02-13": 46,
@@ -995,7 +995,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/investigace.klub-pratel.cz.ico",
     "slug": "klub-pratel-investigace-investigace-klub-pratel-cz",
     "status": "down",
-    "uptime": "41.89%",
+    "uptime": "41.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1006,7 +1006,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 312,
+      "2026-12-25": 60,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1369,8 +1370,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -1387,10 +1387,11 @@
     "time": 502,
     "timeDay": 0,
     "timeWeek": 571,
-    "timeMonth": 526,
-    "timeYear": 477,
+    "timeMonth": 515,
+    "timeYear": 475,
     "dailyMinutesDown": {
-      "2026-12-24": 313,
+      "2026-12-25": 60,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1753,8 +1754,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -1763,15 +1763,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/limesurvey.dopracenakole.net.ico",
     "slug": "limesurvey-limesurvey-dopracenakole-net",
     "status": "down",
-    "uptime": "98.62%",
+    "uptime": "98.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "71.85%",
-    "uptimeYear": "94.20%",
+    "uptimeMonth": "69.14%",
+    "uptimeYear": "93.97%",
     "time": 980,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 1324,
+    "timeMonth": 1320,
     "timeYear": 998,
     "dailyMinutesDown": {
       "2026-02-06": 41,
@@ -1789,7 +1789,8 @@
       "2026-10-26": 1440,
       "2026-10-25": 1440,
       "2026-10-24": 1176,
-      "2026-12-24": 313,
+      "2026-12-25": 60,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
